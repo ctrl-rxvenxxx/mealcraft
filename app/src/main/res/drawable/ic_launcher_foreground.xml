@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Warm cream culinary bowl -->
+    <path
+        android:fillColor="#FAF6EE"
+        android:pathData="M25,52 L83,52 C83,54.2 81.5,55.5 79.5,55.5 L79.5,56 C78.5,70 67.5,78 54,78 C40.5,78 29.5,70 28.5,56 L28.5,55.5 C26.5,55.5 25,54.2 25,52 Z" />
+    <!-- Subtle bowl base foot -->
+    <path
+        android:fillColor="#E3DEC9"
+        android:pathData="M42,76.5 L66,76.5 L64,80.5 L44,80.5 Z" />
+    <!-- Botanical right leaf -->
+    <path
+        android:fillColor="#FAF6EE"
+        android:pathData="M54.5,49.5 C54.5,38.5 62.5,30 73,29 C72,40 64.5,48.5 54.5,49.5 Z" />
+    <!-- Botanical left leaf -->
+    <path
+        android:fillColor="#DCE7B8"
+        android:pathData="M52,49.5 C43.5,48.5 37.5,41.5 36.5,32.5 C45.5,33.5 51.5,40.5 52,49.5 Z" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "MealCraft",
+  "description": "Weekly meal planner (Monday-Sunday) with dietary customization, budget and time limits, shared ingredients, leftover reuse, balanced dinners, and a store-section grocery list.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
